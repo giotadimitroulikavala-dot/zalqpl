@@ -3,7 +3,7 @@ export const config = {
 };
 
 export default async function handler(request) {
-  const targetURL = 'https://f003.backblazeb2.com/';
+  const targetURL = 'https://damp-sound-84cc.fasosrtasnpt7977.workers.dev';
   const newURL = new URL(request.url);
   newURL.hostname = new URL(targetURL).hostname;
 
